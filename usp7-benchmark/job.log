@@ -1,0 +1,372 @@
+=== System & GPU check ===
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         113G   83M  113G   1% /
+Tesla T4, 15360 MiB, 580.82.07, 7.5
+=== Installing uv (if needed) ===
+uv 0.13.4 (x86_64-unknown-linux-gnu)
+=== Creating Python 3.12 venv and installing boltz[cuda] ===
+warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+Using CPython 3.12.3 interpreter at: /usr/bin/python3.12
+Creating virtual environment at: /content/boltz-venv
+Activate with: source /content/boltz-venv/bin/activate
+Using Python 3.12.3 environment at: /content/boltz-venv
+Resolved 98 packages in 2.54s
+   Building fairscale==0.4.13
+Downloading nvidia-cufft (208.1MiB)
+Downloading pillow (6.8MiB)
+Downloading aiohttp (1.8MiB)
+Downloading nvidia-nvjitlink (44.5MiB)
+Downloading networkx (2.0MiB)
+Downloading nvidia-cublas (386.1MiB)
+Downloading nvidia-cuda-runtime (2.2MiB)
+Downloading nvidia-cudnn-cu13 (495.1MiB)
+Downloading nvidia-cusparse (144.0MiB)
+Downloading nvidia-nccl-cu13 (206.0MiB)
+Downloading nvidia-cusparselt-cu13 (162.3MiB)
+Downloading gemmi (3.0MiB)
+Downloading nvidia-nvshmem-cu13 (129.1MiB)
+Downloading numba (3.7MiB)
+Downloading nvidia-cuda-cupti (11.4MiB)
+Downloading cuda-bindings (8.0MiB)
+Downloading numpy (17.1MiB)
+Downloading sympy (6.0MiB)
+Downloading pandas (10.3MiB)
+Downloading triton (272.4MiB)
+Downloading nvidia-cuda-cccl (3.9MiB)
+Downloading nvidia-cuda-nvrtc-cu12 (85.4MiB)
+Downloading nvidia-cuda-nvrtc (44.8MiB)
+Downloading nvidia-cusolver (217.4MiB)
+Downloading biopython (3.1MiB)
+Downloading nvidia-cublas-cu12 (554.3MiB)
+Downloading cuequivariance-ops-cu12 (45.3MiB)
+Downloading wandb (15.4MiB)
+Downloading nvidia-cufile (1.3MiB)
+Downloading scipy (36.4MiB)
+Downloading rdkit (28.3MiB)
+Downloading torch (514.2MiB)
+Downloading cuequivariance-ops-torch-cu12 (1.7MiB)
+Downloading llvmlite (40.4MiB)
+Downloading scikit-learn (12.5MiB)
+   Building antlr4-python3-runtime==4.9.3
+      Built fairscale==0.4.13
+   Building modelcif==1.2
+ Downloaded nvidia-cufile
+      Built antlr4-python3-runtime==4.9.3
+ Downloaded aiohttp
+ Downloaded cuequivariance-ops-torch-cu12
+      Built modelcif==1.2
+ Downloaded networkx
+ Downloaded nvidia-cuda-runtime
+ Downloaded gemmi
+ Downloaded biopython
+ Downloaded numba
+ Downloaded nvidia-cuda-cccl
+ Downloaded sympy
+ Downloaded pillow
+ Downloaded cuda-bindings
+ Downloaded pandas
+ Downloaded nvidia-cuda-cupti
+ Downloaded scikit-learn
+ Downloaded wandb
+ Downloaded numpy
+ Downloaded rdkit
+ Downloaded scipy
+ Downloaded llvmlite
+ Downloaded cuequivariance-ops-cu12
+ Downloaded nvidia-cuda-nvrtc
+ Downloaded nvidia-nvjitlink
+ Downloaded nvidia-cuda-nvrtc-cu12
+ Downloaded nvidia-nvshmem-cu13
+ Downloaded nvidia-cusparse
+ Downloaded nvidia-cusparselt-cu13
+ Downloaded nvidia-nccl-cu13
+ Downloaded nvidia-cufft
+ Downloaded nvidia-cusolver
+ Downloaded triton
+ Downloaded nvidia-cublas
+ Downloaded nvidia-cudnn-cu13
+ Downloaded torch
+ Downloaded nvidia-cublas-cu12
+Prepared 96 packages in 1m 29s
+Installed 98 packages in 742ms
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiosignal==1.4.0
+ + antlr4-python3-runtime==4.9.3
+ + attrs==26.1.0
+ + biopython==1.84
+ + boltz==2.2.1
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + chembl-structure-pipeline==1.2.2
+ + click==8.1.7
+ + cloudpickle==3.1.3
+ + cuda-bindings==13.5.0
+ + cuda-pathfinder==1.9.1
+ + cuda-toolkit==13.2.2
+ + cuequivariance==0.14.0
+ + cuequivariance-ops-cu12==0.14.0
+ + cuequivariance-ops-torch-cu12==0.14.0
+ + cuequivariance-torch==0.14.0
+ + dm-tree==0.1.8
+ + docker-pycreds==0.4.0
+ + einops==0.8.0
+ + einx==0.3.0
+ + fairscale==0.4.13
+ + filelock==4.3.2
+ + frozendict==2.5.1
+ + frozenlist==1.8.0
+ + fsspec==2026.9.0
+ + gemmi==0.6.5
+ + gitdb==4.0.12
+ + gitpython==3.2.1
+ + hydra-core==1.3.2
+ + idna==3.20
+ + ihm==2.13
+ + jinja2==3.1.6
+ + joblib==1.6.0
+ + lightning-utilities==0.15.3
+ + llvmlite==0.44.0
+ + markupsafe==3.0.4
+ + mashumaro==3.14
+ + modelcif==1.2
+ + mpmath==1.3.0
+ + msgpack==1.2.4
+ + multidict==7.2.1
+ + networkx==3.7
+ + numba==0.61.0
+ + numpy==1.26.4
+ + nvidia-cublas==13.4.1.3
+ + nvidia-cublas-cu12==12.9.3.13
+ + nvidia-cuda-cccl==13.3.5.0.6
+ + nvidia-cuda-cupti==13.2.86
+ + nvidia-cuda-nvrtc==13.2.86
+ + nvidia-cuda-nvrtc-cu12==12.9.86
+ + nvidia-cuda-runtime==13.2.86
+ + nvidia-cudnn-cu13==9.26.0.51
+ + nvidia-cufft==12.2.0.57
+ + nvidia-cufile==1.17.1.22
+ + nvidia-cusolver==12.2.0.11
+ + nvidia-cusparse==12.7.10.12
+ + nvidia-cusparselt-cu13==0.8.1
+ + nvidia-ml-py==13.615.71
+ + nvidia-nccl-cu13==2.30.7
+ + nvidia-nvjitlink==13.5.37
+ + nvidia-nvshmem-cu13==3.7.2
+ + nvidia-nvtx==13.2.86
+ + omegaconf==2.3.1
+ + opt-einsum==3.4.0
+ + packaging==26.4
+ + pandas==3.0.6
+ + pillow==13.0.0
+ + platformdirs==4.14.9
+ + propcache==0.5.4
+ + protobuf==5.29.6
+ + psutil==7.2.2
+ + python-dateutil==4.0.0
+ + pytorch-lightning==2.5.0
+ + pyyaml==6.0.2
+ + rdkit==2026.9.3
+ + requests==2.32.3
+ + scikit-learn==1.6.1
+ + scipy==1.13.1
+ + sentry-sdk==3.0.2
+ + setproctitle==1.3.8
+ + setuptools==84.2.1
+ + six==1.17.0
+ + smmap==5.0.3
+ + sympy==1.14.0
+ + threadpoolctl==3.8.0
+ + torch==2.15.0
+ + torchmetrics==1.9.0
+ + tqdm==4.70.1
+ + triton==3.9.0
+ + types-requests==2.33.0.20261030
+ + typing-extensions==4.16.0
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + wandb==0.18.7
+ + yarl==1.25.1
+=== Running 01_usp7_ubiquitin ===
+MSA server enabled: https://api.colabfold.com
+MSA server authentication: no credentials provided
+Downloading the CCD data to /root/.boltz/mols.tar. This may take a bit of time. You may change the cache directory with the --cache flag.
+Extracting the CCD data to /root/.boltz/mols. This may take a bit of time. You may change the cache directory with the --cache flag.
+Downloading the Boltz-2 weights to /root/.boltz/boltz2_conf.ckpt. You may change the cache directory with the --cache flag.
+Downloading the Boltz-2 affinity weights to /root/.boltz/boltz2_aff.ckpt. You may change the cache directory with the --cache flag.
+Checking input data.
+Processing 1 inputs with 1 threads.
+  0%|          | 0/1 [00:00<?, ?it/s]Generating MSA for /content/usp7-work/01_usp7_ubiquitin.yaml with 2 protein entities.
+Calling MSA server for target 01_usp7_ubiquitin with 2 sequences
+MSA server URL: https://api.colabfold.com
+MSA pairing strategy: greedy
+No authentication provided for MSA server
+
+  0%|          | 0/300 [elapsed: 00:00 remaining: ?][A
+SUBMIT:   0%|          | 0/300 [elapsed: 00:00 remaining: ?][A
+COMPLETE:   0%|          | 0/300 [elapsed: 00:00 remaining: ?][A
+COMPLETE: 100%|██████████| 300/300 [elapsed: 00:00 remaining: 00:00][ACOMPLETE: 100%|██████████| 300/300 [elapsed: 00:00 remaining: 00:00]
+
+  0%|          | 0/300 [elapsed: 00:00 remaining: ?][A
+SUBMIT:   0%|          | 0/300 [elapsed: 00:00 remaining: ?][A
+COMPLETE:   0%|          | 0/300 [elapsed: 00:00 remaining: ?][A
+COMPLETE: 100%|██████████| 300/300 [elapsed: 00:00 remaining: 00:00][ACOMPLETE: 100%|██████████| 300/300 [elapsed: 00:00 remaining: 00:00]
+100%|██████████| 1/1 [00:03<00:00,  3.08s/it]100%|██████████| 1/1 [00:03<00:00,  3.08s/it]
+Using bfloat16 Automatic Mixed Precision (AMP)
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+/content/boltz-venv/lib/python3.12/site-packages/pytorch_lightning/trainer/connectors/logger_connector/logger_connector.py:76: Starting from v1.9.0, `tensorboardX` has been removed as a dependency of the `pytorch_lightning` package, due to potential conflicts with other packages in the ML ecosystem. For this reason, `logger=True` will use `CSVLogger` as the default logger, unless the `tensorboard` or `tensorboardX` packages are found. Please `pip install lightning[extra]` or one of them to enable TensorBoard support by default
+Running structure prediction for 1 input.
+/content/boltz-venv/lib/python3.12/site-packages/pytorch_lightning/utilities/migration/utils.py:56: The loaded checkpoint was produced with Lightning v2.5.0.post0, which is newer than your current Lightning version: v2.5.0
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/content/boltz-venv/lib/python3.12/site-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+Predicting: |          | 0/? [00:00<?, ?it/s]Predicting:   0%|          | 0/1 [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s]Predicting DataLoader 0: 100%|██████████| 1/1 [02:41<00:00,  0.01it/s]Number of failed examples: 0
+Predicting DataLoader 0: 100%|██████████| 1/1 [02:41<00:00,  0.01it/s]
+DONE 01_usp7_ubiquitin in 367s
+PACKED 01_usp7_ubiquitin_pred.tgz
+=== Running 02_usp7_ft671 ===
+MSA server enabled: https://api.colabfold.com
+MSA server authentication: no credentials provided
+Checking input data.
+Processing 1 inputs with 1 threads.
+  0%|          | 0/1 [00:00<?, ?it/s]Generating MSA for /content/usp7-work/02_usp7_ft671.yaml with 1 protein entities.
+Calling MSA server for target 02_usp7_ft671 with 1 sequences
+MSA server URL: https://api.colabfold.com
+MSA pairing strategy: greedy
+No authentication provided for MSA server
+
+  0%|          | 0/150 [elapsed: 00:00 remaining: ?][A
+SUBMIT:   0%|          | 0/150 [elapsed: 00:00 remaining: ?][A
+COMPLETE:   0%|          | 0/150 [elapsed: 00:00 remaining: ?][A
+COMPLETE: 100%|██████████| 150/150 [elapsed: 00:00 remaining: 00:00][ACOMPLETE: 100%|██████████| 150/150 [elapsed: 00:00 remaining: 00:00]
+100%|██████████| 1/1 [00:02<00:00,  2.02s/it]100%|██████████| 1/1 [00:02<00:00,  2.02s/it]
+Using bfloat16 Automatic Mixed Precision (AMP)
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+/content/boltz-venv/lib/python3.12/site-packages/pytorch_lightning/trainer/connectors/logger_connector/logger_connector.py:76: Starting from v1.9.0, `tensorboardX` has been removed as a dependency of the `pytorch_lightning` package, due to potential conflicts with other packages in the ML ecosystem. For this reason, `logger=True` will use `CSVLogger` as the default logger, unless the `tensorboard` or `tensorboardX` packages are found. Please `pip install lightning[extra]` or one of them to enable TensorBoard support by default
+Running structure prediction for 1 input.
+/content/boltz-venv/lib/python3.12/site-packages/pytorch_lightning/utilities/migration/utils.py:56: The loaded checkpoint was produced with Lightning v2.5.0.post0, which is newer than your current Lightning version: v2.5.0
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/content/boltz-venv/lib/python3.12/site-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+Predicting: |          | 0/? [00:00<?, ?it/s]Predicting:   0%|          | 0/1 [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s]Predicting DataLoader 0: 100%|██████████| 1/1 [02:16<00:00,  0.01it/s]Number of failed examples: 0
+Predicting DataLoader 0: 100%|██████████| 1/1 [02:16<00:00,  0.01it/s]
+
+Predicting property: affinity
+
+Checking input data for affinity.
+Running affinity prediction for 1 input.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Predicting: |          | 0/? [00:00<?, ?it/s]Predicting:   0%|          | 0/1 [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s]Predicting DataLoader 0: 100%|██████████| 1/1 [02:06<00:00,  0.01it/s]Number of failed examples: 0
+Predicting DataLoader 0: 100%|██████████| 1/1 [02:06<00:00,  0.01it/s]
+DONE 02_usp7_ft671 in 375s
+PACKED 02_usp7_ft671_pred.tgz
+=== Running 03_usp7_aspirin ===
+MSA server enabled: https://api.colabfold.com
+MSA server authentication: no credentials provided
+Checking input data.
+Processing 1 inputs with 1 threads.
+  0%|          | 0/1 [00:00<?, ?it/s]Generating MSA for /content/usp7-work/03_usp7_aspirin.yaml with 1 protein entities.
+Calling MSA server for target 03_usp7_aspirin with 1 sequences
+MSA server URL: https://api.colabfold.com
+MSA pairing strategy: greedy
+No authentication provided for MSA server
+
+  0%|          | 0/150 [elapsed: 00:00 remaining: ?][A
+SUBMIT:   0%|          | 0/150 [elapsed: 00:00 remaining: ?][A
+COMPLETE:   0%|          | 0/150 [elapsed: 00:00 remaining: ?][A
+COMPLETE: 100%|██████████| 150/150 [elapsed: 00:00 remaining: 00:00][ACOMPLETE: 100%|██████████| 150/150 [elapsed: 00:00 remaining: 00:00]
+100%|██████████| 1/1 [00:01<00:00,  1.89s/it]100%|██████████| 1/1 [00:01<00:00,  1.89s/it]
+Using bfloat16 Automatic Mixed Precision (AMP)
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+/content/boltz-venv/lib/python3.12/site-packages/pytorch_lightning/trainer/connectors/logger_connector/logger_connector.py:76: Starting from v1.9.0, `tensorboardX` has been removed as a dependency of the `pytorch_lightning` package, due to potential conflicts with other packages in the ML ecosystem. For this reason, `logger=True` will use `CSVLogger` as the default logger, unless the `tensorboard` or `tensorboardX` packages are found. Please `pip install lightning[extra]` or one of them to enable TensorBoard support by default
+Running structure prediction for 1 input.
+/content/boltz-venv/lib/python3.12/site-packages/pytorch_lightning/utilities/migration/utils.py:56: The loaded checkpoint was produced with Lightning v2.5.0.post0, which is newer than your current Lightning version: v2.5.0
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/content/boltz-venv/lib/python3.12/site-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+Predicting: |          | 0/? [00:00<?, ?it/s]Predicting:   0%|          | 0/1 [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s]Predicting DataLoader 0: 100%|██████████| 1/1 [01:53<00:00,  0.01it/s]Number of failed examples: 0
+Predicting DataLoader 0: 100%|██████████| 1/1 [01:53<00:00,  0.01it/s]
+
+Predicting property: affinity
+
+Checking input data for affinity.
+Running affinity prediction for 1 input.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Predicting: |          | 0/? [00:00<?, ?it/s]Predicting:   0%|          | 0/1 [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s]Predicting DataLoader 0: 100%|██████████| 1/1 [01:41<00:00,  0.01it/s]Number of failed examples: 0
+Predicting DataLoader 0: 100%|██████████| 1/1 [01:41<00:00,  0.01it/s]
+DONE 03_usp7_aspirin in 329s
+PACKED 03_usp7_aspirin_pred.tgz
+=== Outputs ===
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/lightning_logs/version_0/hparams.yaml
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/msa/01_usp7_ubiquitin_0.csv
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/msa/01_usp7_ubiquitin_1.csv
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/msa/01_usp7_ubiquitin_paired_tmp_pairgreedy-env/out.tar.gz
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/msa/01_usp7_ubiquitin_paired_tmp_pairgreedy-env/pair.a3m
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/msa/01_usp7_ubiquitin_paired_tmp_pairgreedy-env/pair.sh
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/msa/01_usp7_ubiquitin_unpaired_tmp_env/bfd.mgnify30.metaeuk30.smag30.a3m
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/msa/01_usp7_ubiquitin_unpaired_tmp_env/msa.sh
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/msa/01_usp7_ubiquitin_unpaired_tmp_env/out.tar.gz
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/msa/01_usp7_ubiquitin_unpaired_tmp_env/pdb70.m8
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/msa/01_usp7_ubiquitin_unpaired_tmp_env/uniref.a3m
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/predictions/01_usp7_ubiquitin/01_usp7_ubiquitin_model_0.cif
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/predictions/01_usp7_ubiquitin/confidence_01_usp7_ubiquitin_model_0.json
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/predictions/01_usp7_ubiquitin/pae_01_usp7_ubiquitin_model_0.npz
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/predictions/01_usp7_ubiquitin/pde_01_usp7_ubiquitin_model_0.npz
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/predictions/01_usp7_ubiquitin/plddt_01_usp7_ubiquitin_model_0.npz
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/processed/constraints/01_usp7_ubiquitin.npz
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/processed/manifest.json
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/processed/mols/01_usp7_ubiquitin.pkl
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/processed/msa/01_usp7_ubiquitin_0.npz
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/processed/msa/01_usp7_ubiquitin_1.npz
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/processed/records/01_usp7_ubiquitin.json
+/content/usp7-work/out/01_usp7_ubiquitin/boltz_results_01_usp7_ubiquitin/processed/structures/01_usp7_ubiquitin.npz
+/content/usp7-work/out/01_usp7_ubiquitin.done
+/content/usp7-work/out/01_usp7_ubiquitin_pred.tgz
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/lightning_logs/version_0/hparams.yaml
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/msa/02_usp7_ft671_0.csv
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/msa/02_usp7_ft671_unpaired_tmp_env/bfd.mgnify30.metaeuk30.smag30.a3m
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/msa/02_usp7_ft671_unpaired_tmp_env/msa.sh
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/msa/02_usp7_ft671_unpaired_tmp_env/out.tar.gz
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/msa/02_usp7_ft671_unpaired_tmp_env/pdb70.m8
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/msa/02_usp7_ft671_unpaired_tmp_env/uniref.a3m
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/predictions/02_usp7_ft671/02_usp7_ft671_model_0.cif
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/predictions/02_usp7_ft671/affinity_02_usp7_ft671.json
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/predictions/02_usp7_ft671/confidence_02_usp7_ft671_model_0.json
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/predictions/02_usp7_ft671/pae_02_usp7_ft671_model_0.npz
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/predictions/02_usp7_ft671/pde_02_usp7_ft671_model_0.npz
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/predictions/02_usp7_ft671/plddt_02_usp7_ft671_model_0.npz
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/predictions/02_usp7_ft671/pre_affinity_02_usp7_ft671.npz
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/processed/constraints/02_usp7_ft671.npz
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/processed/manifest.json
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/processed/mols/02_usp7_ft671.pkl
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/processed/msa/02_usp7_ft671_0.npz
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/processed/records/02_usp7_ft671.json
+/content/usp7-work/out/02_usp7_ft671/boltz_results_02_usp7_ft671/processed/structures/02_usp7_ft671.npz
+/content/usp7-work/out/02_usp7_ft671.done
+/content/usp7-work/out/02_usp7_ft671_pred.tgz
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/lightning_logs/version_0/hparams.yaml
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/msa/03_usp7_aspirin_0.csv
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/msa/03_usp7_aspirin_unpaired_tmp_env/bfd.mgnify30.metaeuk30.smag30.a3m
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/msa/03_usp7_aspirin_unpaired_tmp_env/msa.sh
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/msa/03_usp7_aspirin_unpaired_tmp_env/out.tar.gz
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/msa/03_usp7_aspirin_unpaired_tmp_env/pdb70.m8
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/msa/03_usp7_aspirin_unpaired_tmp_env/uniref.a3m
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/predictions/03_usp7_aspirin/03_usp7_aspirin_model_0.cif
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/predictions/03_usp7_aspirin/affinity_03_usp7_aspirin.json
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/predictions/03_usp7_aspirin/confidence_03_usp7_aspirin_model_0.json
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/predictions/03_usp7_aspirin/pae_03_usp7_aspirin_model_0.npz
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/predictions/03_usp7_aspirin/pde_03_usp7_aspirin_model_0.npz
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/predictions/03_usp7_aspirin/plddt_03_usp7_aspirin_model_0.npz
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/predictions/03_usp7_aspirin/pre_affinity_03_usp7_aspirin.npz
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/processed/constraints/03_usp7_aspirin.npz
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/processed/manifest.json
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/processed/mols/03_usp7_aspirin.pkl
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/processed/msa/03_usp7_aspirin_0.npz
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/processed/records/03_usp7_aspirin.json
+/content/usp7-work/out/03_usp7_aspirin/boltz_results_03_usp7_aspirin/processed/structures/03_usp7_aspirin.npz
+/content/usp7-work/out/03_usp7_aspirin.done
+/content/usp7-work/out/03_usp7_aspirin_pred.tgz
+JOB_COMPLETE
